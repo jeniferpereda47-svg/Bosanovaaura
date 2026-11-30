@@ -1,12 +1,12 @@
-# Bosanovaaura
+# aurastudy
 Tu app confiable, descubre tu aura
 
 ## Link de la app
-PEGA-AQUI-TU-LINK-DE-LA-APP
+https://bluehour-learning-streaks.lovable.app/mascota
 
 ## Documento
-[Ver Estudio del aura.pdf](Estudio%20del%20aura.pdf)
 
+[Ver Aura Study.pdf](Aura%20Study.pdf) 
 ## Materias
 - Materia 1
 - Materia 2
